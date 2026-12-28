@@ -1,1 +1,1 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4b3fbf,35:b05fc0,65:ff6f91,100:ffb347&height=220&section=header&text=mt4s&fontSize=60&fontColor=ffffff&animation=fadeIn" />
+<img width="100%" src="banner_ia.webp" />
