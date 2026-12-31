@@ -95,9 +95,9 @@ Oi! Eu sou o **mt4s**, dev brasileiro que gosta de pegar uma ideia e transformar
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mt4s-sys/mt4s-sys/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mt4s-sys/mt4s-sys/output/snake.svg" />
-    <img src="https://raw.githubusercontent.com/mt4s-sys/mt4s-sys/output/snake.svg" alt="Cobrinha comendo as contribuições do GitHub" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg" />
+    <img src="assets/snake.svg" alt="Cobrinha comendo as contribuições do GitHub" width="100%" />
   </picture>
 </p>
 
