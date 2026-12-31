@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=FFB86C&center=true&vCenter=true&width=760&height=70&lines=oi%2C+eu+sou+o+mt4s;dev+Android+%E2%80%A2+Web+%E2%80%A2+Automa%C3%A7%C3%A3o;transformando+ideias+em+projetos+que+rodam;caf%C3%A9+primeiro%2C+c%C3%B3digo+depois" alt="oi, eu sou o mt4s — dev Android, Web e Automação" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=FFB86C&center=true&vCenter=true&width=760&height=70&lines=oi%2C+eu+sou+o+mt4s;dev+Android+%E2%80%A2+Web+%E2%80%A2+Automa%C3%A7%C3%A3o;transformando+ideias+em+projetos+que+rodam;caf%C3%A9+primeiro%2C+c%C3%B3digo+depois" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=C2410C&center=true&vCenter=true&width=760&height=70&lines=oi%2C+eu+sou+o+mt4s;dev+Android+%E2%80%A2+Web+%E2%80%A2+Automa%C3%A7%C3%A3o;transformando+ideias+em+projetos+que+rodam;caf%C3%A9+primeiro%2C+c%C3%B3digo+depois" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=FFB86C&center=true&vCenter=true&width=760&height=70&lines=oi%2C+eu+sou+o+mt4s;dev+Android+%E2%80%A2+Web+%E2%80%A2+Automa%C3%A7%C3%A3o;transformando+ideias+em+projetos+que+rodam;caf%C3%A9+primeiro%2C+c%C3%B3digo+depois" alt="oi, eu sou o mt4s — dev Android, Web e Automação" />
+  </picture>
 </p>
 
 <p align="center">
