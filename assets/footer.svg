@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+  <defs>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 128) scale(210 95)">
+      <stop stop-color="#ffd580" stop-opacity="0.55"/>
+      <stop offset="0.35" stop-color="#ffb86c" stop-opacity="0.3"/>
+      <stop offset="0.7" stop-color="#ff79c6" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#9d4edd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunCore" x1="600" y1="104" x2="600" y2="152" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd580"/>
+      <stop offset="1" stop-color="#ff79c6"/>
+    </linearGradient>
+    <linearGradient id="duneA" x1="0" y1="120" x2="0" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9d4edd" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9d4edd" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="duneB" x1="0" y1="140" x2="0" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff79c6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7b2cbf" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="duneC" x1="0" y1="155" x2="0" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb86c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffb86c" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="600" cy="128" rx="230" ry="92" fill="url(#sun)"/>
+  <path d="M600 104A22 22 0 0 1 600 148A22 22 0 0 1 600 104Z" fill="url(#sunCore)" opacity="0.9"/>
+  <path d="M0 138C120 118 220 128 320 142C430 157 500 146 600 136C700 126 790 148 900 147C1000 146 1100 126 1200 134V180H0V138Z" fill="url(#duneA)"/>
+  <path d="M0 152C140 136 250 162 380 158C500 154 560 138 680 148C800 158 900 160 1020 146C1090 138 1150 140 1200 146V180H0V152Z" fill="url(#duneB)"/>
+  <path d="M0 164C160 150 300 174 470 166C620 159 720 166 840 168C970 170 1090 152 1200 160V180H0V164Z" fill="url(#duneC)"/>
+  <g fill="#ffe7b3">
+    <circle cx="238" cy="44" r="1.6" opacity="0.8"/>
+    <circle cx="352" cy="24" r="1.2" opacity="0.6"/>
+    <circle cx="470" cy="52" r="1.8" opacity="0.8"/>
+    <circle cx="742" cy="38" r="1.4" opacity="0.7"/>
+    <circle cx="858" cy="66" r="1.8" opacity="0.8"/>
+    <circle cx="964" cy="34" r="1.2" opacity="0.6"/>
+    <circle cx="560" cy="20" r="1" opacity="0.55"/>
+    <circle cx="676" cy="22" r="1" opacity="0.55"/>
+  </g>
+  <g stroke="#ffd580" stroke-width="1.2" stroke-linecap="round" opacity="0.7">
+    <path d="M300 36v8M296 40h8"/>
+    <path d="M900 30v8M896 34h8"/>
+  </g>
+</svg>

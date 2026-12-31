@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" fill="none">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="32" x2="1200" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9d4edd" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#9d4edd" stop-opacity="0.8"/>
+      <stop offset="0.42" stop-color="#ff79c6"/>
+      <stop offset="0.58" stop-color="#ffb86c"/>
+      <stop offset="0.78" stop-color="#ffb86c" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ffd580" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 32) rotate(90) scale(30 115)">
+      <stop stop-color="#ff79c6" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#ffb86c" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ffb86c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="600" cy="32" rx="115" ry="30" fill="url(#halo)"/>
+  <path d="M0 32H505M695 32H1200" stroke="url(#beam)" stroke-width="2"/>
+  <path d="M600 9V17M600 47V55M577 32H585M615 32H623" stroke="#ff79c6" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M585.5 17.5L591 23M608.5 17.5L603 23M585.5 46.5L591 41M608.5 46.5L603 41" stroke="#ffb86c" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="600" cy="32" r="12" stroke="#ffb86c" stroke-width="1.6"/>
+  <circle cx="600" cy="32" r="5" fill="#ffd580"/>
+  <circle cx="532" cy="32" r="2" fill="#c77dff"/>
+  <circle cx="668" cy="32" r="2" fill="#ffb86c"/>
+  <circle cx="512" cy="32" r="1.2" fill="#c77dff" opacity="0.7"/>
+  <circle cx="688" cy="32" r="1.2" fill="#ffb86c" opacity="0.7"/>
+</svg>
